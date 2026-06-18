@@ -1,5 +1,5 @@
 # Sistema de Gestión de Restaurante
-**Estudiante:** Diego Cristofer Narváez Alvarado
+**Nombre:** Diego Cristofer Narváez Alvarado
 
 # Descripción del proyecto
 Este es un sistema sencillo que hice para practicar la Programación Orientada a Objetos en Python. La idea es poder gestionar un restaurante de forma básica, permitiendo registrar productos para el menú y también tener una lista de clientes. El objetivo principal de este trabajo fue aprender a organizar el código en módulos y carpetas para que no todo esté en un solo archivo, lo cual hace que el proyecto sea mucho más ordenado.
